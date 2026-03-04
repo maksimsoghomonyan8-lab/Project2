@@ -1,0 +1,434 @@
+[
+  {
+    "id": 1,
+    "name": "Помидоры черри",
+    "price": 189,
+    "category": "Овощи",
+    "weight": "250 г",
+    "image": "https://images.unsplash.com/photo-1546470427-0d4db154ceb8?w=400&h=400&fit=crop",
+    "popularity": 95
+  },
+  {
+    "id": 2,
+    "name": "Огурцы свежие",
+    "price": 79,
+    "category": "Овощи",
+    "weight": "500 г",
+    "image": "https://images.unsplash.com/photo-1449300079323-02e209d9d3a6?w=400&h=400&fit=crop",
+    "popularity": 90
+  },
+  {
+    "id": 3,
+    "name": "Авокадо",
+    "price": 149,
+    "category": "Овощи",
+    "weight": "1 шт",
+    "image": "https://images.unsplash.com/photo-1523049673857-eb18f1d7b578?w=400&h=400&fit=crop",
+    "popularity": 88
+  },
+  {
+    "id": 4,
+    "name": "Перец болгарский",
+    "price": 129,
+    "category": "Овощи",
+    "weight": "300 г",
+    "image": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?w=400&h=400&fit=crop",
+    "popularity": 75
+  },
+  {
+    "id": 5,
+    "name": "Брокколи",
+    "price": 169,
+    "category": "Овощи",
+    "weight": "400 г",
+    "image": "https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=400&h=400&fit=crop",
+    "popularity": 72
+  },
+  {
+    "id": 6,
+    "name": "Морковь",
+    "price": 59,
+    "category": "Овощи",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=400&h=400&fit=crop",
+    "popularity": 85
+  },
+  {
+    "id": 7,
+    "name": "Картофель",
+    "price": 49,
+    "category": "Овощи",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1518977676601-b53f82ber633?w=400&h=400&fit=crop",
+    "popularity": 92
+  },
+  {
+    "id": 8,
+    "name": "Лук репчатый",
+    "price": 39,
+    "category": "Овощи",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?w=400&h=400&fit=crop",
+    "popularity": 80
+  },
+  {
+    "id": 9,
+    "name": "Бананы",
+    "price": 89,
+    "category": "Фрукты",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=400&h=400&fit=crop",
+    "popularity": 97
+  },
+  {
+    "id": 10,
+    "name": "Яблоки Голден",
+    "price": 119,
+    "category": "Фрукты",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?w=400&h=400&fit=crop",
+    "popularity": 92
+  },
+  {
+    "id": 11,
+    "name": "Апельсины",
+    "price": 139,
+    "category": "Фрукты",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1547514701-42782101795e?w=400&h=400&fit=crop",
+    "popularity": 85
+  },
+  {
+    "id": 12,
+    "name": "Клубника",
+    "price": 349,
+    "category": "Фрукты",
+    "weight": "300 г",
+    "image": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=400&h=400&fit=crop",
+    "popularity": 93
+  },
+  {
+    "id": 13,
+    "name": "Лимоны",
+    "price": 99,
+    "category": "Фрукты",
+    "weight": "500 г",
+    "image": "https://images.unsplash.com/photo-1590502593747-42a996133562?w=400&h=400&fit=crop",
+    "popularity": 74
+  },
+  {
+    "id": 14,
+    "name": "Виноград зелёный",
+    "price": 249,
+    "category": "Фрукты",
+    "weight": "500 г",
+    "image": "https://images.unsplash.com/photo-1537640538966-79f369143f8f?w=400&h=400&fit=crop",
+    "popularity": 78
+  },
+  {
+    "id": 15,
+    "name": "Манго",
+    "price": 199,
+    "category": "Фрукты",
+    "weight": "1 шт",
+    "image": "https://images.unsplash.com/photo-1553279768-865429fa0078?w=400&h=400&fit=crop",
+    "popularity": 82
+  },
+  {
+    "id": 16,
+    "name": "Груши",
+    "price": 159,
+    "category": "Фрукты",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1514756331096-242fdeb70d4a?w=400&h=400&fit=crop",
+    "popularity": 70
+  },
+  {
+    "id": 17,
+    "name": "Молоко 3.2%",
+    "price": 89,
+    "category": "Молочные продукты",
+    "weight": "1 л",
+    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?w=400&h=400&fit=crop",
+    "popularity": 96
+  },
+  {
+    "id": 18,
+    "name": "Сыр Гауда",
+    "price": 459,
+    "category": "Молочные продукты",
+    "weight": "300 г",
+    "image": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=400&h=400&fit=crop",
+    "popularity": 82
+  },
+  {
+    "id": 19,
+    "name": "Творог 5%",
+    "price": 109,
+    "category": "Молочные продукты",
+    "weight": "200 г",
+    "image": "https://images.unsplash.com/photo-1631209121750-a9f656d1cae5?w=400&h=400&fit=crop",
+    "popularity": 78
+  },
+  {
+    "id": 20,
+    "name": "Йогурт натуральный",
+    "price": 69,
+    "category": "Молочные продукты",
+    "weight": "200 г",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&h=400&fit=crop",
+    "popularity": 80
+  },
+  {
+    "id": 21,
+    "name": "Сметана 20%",
+    "price": 79,
+    "category": "Молочные продукты",
+    "weight": "300 г",
+    "image": "https://images.unsplash.com/photo-1628088062854-d1870b4553da?w=400&h=400&fit=crop",
+    "popularity": 76
+  },
+  {
+    "id": 22,
+    "name": "Масло сливочное",
+    "price": 179,
+    "category": "Молочные продукты",
+    "weight": "200 г",
+    "image": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=400&h=400&fit=crop",
+    "popularity": 88
+  },
+  {
+    "id": 23,
+    "name": "Кефир 1%",
+    "price": 65,
+    "category": "Молочные продукты",
+    "weight": "1 л",
+    "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&h=400&fit=crop",
+    "popularity": 73
+  },
+  {
+    "id": 24,
+    "name": "Куриная грудка",
+    "price": 329,
+    "category": "Мясо",
+    "weight": "500 г",
+    "image": "https://images.unsplash.com/photo-1604503468506-a8da13d82571?w=400&h=400&fit=crop",
+    "popularity": 94
+  },
+  {
+    "id": 25,
+    "name": "Фарш говяжий",
+    "price": 449,
+    "category": "Мясо",
+    "weight": "500 г",
+    "image": "https://images.unsplash.com/photo-1602470520998-f4a52199a3d6?w=400&h=400&fit=crop",
+    "popularity": 86
+  },
+  {
+    "id": 26,
+    "name": "Свинина (шейка)",
+    "price": 529,
+    "category": "Мясо",
+    "weight": "500 г",
+    "image": "https://images.unsplash.com/photo-1588168333986-5078d3ae3976?w=400&h=400&fit=crop",
+    "popularity": 77
+  },
+  {
+    "id": 27,
+    "name": "Стейк рибай",
+    "price": 899,
+    "category": "Мясо",
+    "weight": "300 г",
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=400&fit=crop",
+    "popularity": 90
+  },
+  {
+    "id": 28,
+    "name": "Куриные крылья",
+    "price": 219,
+    "category": "Мясо",
+    "weight": "500 г",
+    "image": "https://images.unsplash.com/photo-1527477396000-e27163b4bbed?w=400&h=400&fit=crop",
+    "popularity": 83
+  },
+  {
+    "id": 29,
+    "name": "Сёмга филе",
+    "price": 799,
+    "category": "Мясо",
+    "weight": "300 г",
+    "image": "https://images.unsplash.com/photo-1499125562588-29fb8a56b5d5?w=400&h=400&fit=crop",
+    "popularity": 91
+  },
+  {
+    "id": 30,
+    "name": "Вода минеральная",
+    "price": 49,
+    "category": "Напитки",
+    "weight": "1.5 л",
+    "image": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=400&h=400&fit=crop",
+    "popularity": 91
+  },
+  {
+    "id": 31,
+    "name": "Сок апельсиновый",
+    "price": 129,
+    "category": "Напитки",
+    "weight": "1 л",
+    "image": "https://images.unsplash.com/photo-1621506289937-a8e4df240d0b?w=400&h=400&fit=crop",
+    "popularity": 83
+  },
+  {
+    "id": 32,
+    "name": "Чай зелёный",
+    "price": 199,
+    "category": "Напитки",
+    "weight": "100 г",
+    "image": "https://images.unsplash.com/photo-1556881286-fc6915169721?w=400&h=400&fit=crop",
+    "popularity": 79
+  },
+  {
+    "id": 33,
+    "name": "Кофе молотый",
+    "price": 389,
+    "category": "Напитки",
+    "weight": "250 г",
+    "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&h=400&fit=crop",
+    "popularity": 95
+  },
+  {
+    "id": 34,
+    "name": "Сок яблочный",
+    "price": 109,
+    "category": "Напитки",
+    "weight": "1 л",
+    "image": "https://images.unsplash.com/photo-1576673442511-7e39b6545c87?w=400&h=400&fit=crop",
+    "popularity": 75
+  },
+  {
+    "id": 35,
+    "name": "Лимонад",
+    "price": 79,
+    "category": "Напитки",
+    "weight": "500 мл",
+    "image": "https://images.unsplash.com/photo-1621263764928-df1444c5e859?w=400&h=400&fit=crop",
+    "popularity": 72
+  },
+  {
+    "id": 36,
+    "name": "Какао",
+    "price": 159,
+    "category": "Напитки",
+    "weight": "200 г",
+    "image": "https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?w=400&h=400&fit=crop",
+    "popularity": 68
+  },
+  {
+    "id": 37,
+    "name": "Рис басмати",
+    "price": 179,
+    "category": "Бакалея",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&h=400&fit=crop",
+    "popularity": 87
+  },
+  {
+    "id": 38,
+    "name": "Макароны спагетти",
+    "price": 99,
+    "category": "Бакалея",
+    "weight": "500 г",
+    "image": "https://images.unsplash.com/photo-1551462147-ff29053bfc14?w=400&h=400&fit=crop",
+    "popularity": 84
+  },
+  {
+    "id": 39,
+    "name": "Масло оливковое",
+    "price": 599,
+    "category": "Бакалея",
+    "weight": "500 мл",
+    "image": "https://images.unsplash.com/photo-1474979266404-7eadf1838a7c?w=400&h=400&fit=crop",
+    "popularity": 76
+  },
+  {
+    "id": 40,
+    "name": "Мёд натуральный",
+    "price": 399,
+    "category": "Бакалея",
+    "weight": "350 г",
+    "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=400&h=400&fit=crop",
+    "popularity": 81
+  },
+  {
+    "id": 41,
+    "name": "Гречка",
+    "price": 89,
+    "category": "Бакалея",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1595855759920-86fdebb79b10?w=400&h=400&fit=crop",
+    "popularity": 88
+  },
+  {
+    "id": 42,
+    "name": "Овсянка",
+    "price": 69,
+    "category": "Бакалея",
+    "weight": "500 г",
+    "image": "https://images.unsplash.com/photo-1614961233913-a5113a4a34ed?w=400&h=400&fit=crop",
+    "popularity": 74
+  },
+  {
+    "id": 43,
+    "name": "Мука пшеничная",
+    "price": 79,
+    "category": "Бакалея",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=400&h=400&fit=crop",
+    "popularity": 70
+  },
+  {
+    "id": 44,
+    "name": "Сахар",
+    "price": 69,
+    "category": "Бакалея",
+    "weight": "1 кг",
+    "image": "https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=400&h=400&fit=crop",
+    "popularity": 85
+  },
+  {
+    "id": 45,
+    "name": "Шоколад тёмный",
+    "price": 149,
+    "category": "Бакалея",
+    "weight": "100 г",
+    "image": "https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400&h=400&fit=crop",
+    "popularity": 89
+  },
+  {
+    "id": 46,
+    "name": "Чеснок",
+    "price": 99,
+    "category": "Овощи",
+    "weight": "200 г",
+    "image": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2571?w=400&h=400&fit=crop",
+    "popularity": 71
+  },
+  {
+    "id": 47,
+    "name": "Шпинат",
+    "price": 139,
+    "category": "Овощи",
+    "weight": "200 г",
+    "image": "https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=400&h=400&fit=crop",
+    "popularity": 69
+  },
+  {
+    "id": 48,
+    "name": "Киви",
+    "price": 169,
+    "category": "Фрукты",
+    "weight": "500 г",
+    "image": "https://images.unsplash.com/photo-1585059895524-72f83bab7bae?w=400&h=400&fit=crop",
+    "popularity": 73
+  }
+]
